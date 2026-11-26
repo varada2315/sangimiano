@@ -7,6 +7,13 @@ export default defineConfig({
   server: {
     port: 5096,
     host: '0.0.0.0',
-    allowedHosts: ['sangimiano.gime.cyberpunk.co.in', 'sangimi.cyberpunk.co.in', 'dripdown.cyberpunk.co.in']
+    allowedHosts: [
+      'sangimiano.gime.cyberpunk.co.in',
+      'sangimi.cyberpunk.co.in',
+      'dripdown.cyberpunk.co.in',
+      'dripdownunder.in',
+      'www.dripdownunder.in',
+      '.dripdownunder.in'
+    ]
   }
 })
